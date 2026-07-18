@@ -43,3 +43,18 @@ After a successful compilation, an executable file is created. Run it from the t
 ```
 myprogram
 ```
+
+Before compiling your OpenMP programs, let's verify that everything is installed correctly.
+
+### Check GCC Installation
+Open your terminal (MSYS2 or Command Prompt) and run:
+```
+gcc --version
+```
+You should see version information for GCC (should be 10.x or higher).
+
+### Check OpenMP Support
+```
+gcc -fopenmp -v
+```
+This should show that OpenMP is enabled without errors.
