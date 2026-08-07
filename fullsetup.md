@@ -17,31 +17,6 @@ MinGW-w64 is a development toolchain that provides a version of the GCC compiler
    ```
    C:\msys64\ucrt64\bin
    ```
-5. Create a `tasks.json` file in your `.vscode` folder to tell VS Code how to compile your program with the `-fopenmp` flag:
-
-   ```json
-   {
-     "version": "2.0.0",
-     "tasks": [
-       {
-         "label": "C/C++: Build with OpenMP",
-         "type": "shell",
-         "command": "gcc",
-         "args": [
-           "-g",
-           "-fopenmp",
-           "${file}",
-           "-o",
-           "${fileDirname}/${fileBasenameNoExtension}"
-         ],
-         "group": {
-           "kind": "build",
-           "isDefault": true
-         }
-       }
-     ]
-   }
-   ```
 
 ## 2. Compile & Run
 
